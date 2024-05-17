@@ -1,3 +1,7 @@
+# Conversación
+
+[link](https://chatgpt.com/share/2f397aec-6a18-4e63-8e5b-ede8b7475d04)
+
 # Rúbrica
 
 | **Criterio**                                      | **Nivel de Logro** | **Descripción**                                                                                                                                                                                                                                                                                                                              |
